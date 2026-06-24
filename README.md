@@ -2,13 +2,13 @@
 A Scientific Calculator built with Python and Tkinter featuring arithmetic operations, scientific functions, memory management, history tracking, and degree/radian mode support.
 #Scientific Calculator using Python Tkinter
 
-##Overview
+Overview
 
 A feature-rich Scientific Calculator built using Python and Tkinter. This desktop application provides both basic and advanced mathematical operations through an intuitive graphical user interface. It is designed to help users perform scientific calculations efficiently while demonstrating GUI development concepts in Python.
 
-##Features
+Features
 
-##Basic Operations
+Basic Operations
 
 - Addition (+)
 - Subtraction (-)
@@ -17,7 +17,7 @@ A feature-rich Scientific Calculator built using Python and Tkinter. This deskto
 - Modulus (%)
 - Power (x^y)
 
-##Scientific Functions
+Scientific Functions
 
 - Square Root (√)
 - Cube Root (∛)
@@ -31,20 +31,20 @@ A feature-rich Scientific Calculator built using Python and Tkinter. This deskto
 - Natural Logarithm (ln)
 - Exponential (exp)
 
-##Mathematical Constants
+Mathematical Constants
 
 - Pi (π)
 - Euler's Number (e)
 - Tau (τ)
 
-##Memory Functions
+Memory Functions
 
 - Memory Store (M+)
 - Memory Recall (MR)
 - Memory Clear (MC)
 - Memory Subtract (M-)
 
-##Additional Features
+Additional Features
 
 - Degree/Radian Mode Toggle
 - Calculation History
@@ -54,13 +54,13 @@ A feature-rich Scientific Calculator built using Python and Tkinter. This deskto
 - Interactive Tooltips
 - Responsive Grid-Based Layout
 
-##Technologies Used
+Technologies Used
 
 - Python 3
 - Tkinter
 - Math Module
 
-##Project Structure
+Project Structure
 
 scientific-calculator/
 │
@@ -68,7 +68,7 @@ scientific-calculator/
 ├── README.md
 └── screenshots/
 
-##Installation
+Installation
 
 1. Clone the repository:
 
@@ -82,7 +82,7 @@ cd scientific-calculator
 
 python calculator.py
 
-##Usage
+Usage
 
 1. Launch the application.
 2. Enter numbers using the keyboard or on-screen buttons.
@@ -91,7 +91,7 @@ python calculator.py
 5. Use memory functions to store and recall values.
 6. View previous calculations using the History feature.
 
-##Learning Outcomes
+Learning Outcomes
 
 - GUI Development using Tkinter
 - Event-Driven Programming
@@ -101,7 +101,7 @@ python calculator.py
 - Memory Management
 - User Interface Design
 
-##Future Enhancements
+Future Enhancements
 
 - Dark/Light Theme Switching
 - Scientific Expression Parser
@@ -110,10 +110,10 @@ python calculator.py
 - Improved Error Handling
 - Advanced Mathematical Functions
 
-##Author
+Author
 
 Developed as a Python GUI project to explore scientific calculations, desktop application development, and user-friendly interface design using Tkinter.
 
-##License
+License
 
 This project is open-source and available under the MIT License.
